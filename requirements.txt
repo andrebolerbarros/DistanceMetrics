@@ -1,0 +1,4 @@
+# Only needed to run the code snippets in the notes.
+numpy==2.4.6
+scipy==1.18.0
+scikit-learn==1.9.0
